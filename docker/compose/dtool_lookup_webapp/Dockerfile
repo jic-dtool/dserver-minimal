@@ -1,4 +1,4 @@
-FROM node:20-bookworm-slim
+FROM node:25-bookworm-slim
 
 # Track the upstream default branches; override with a commit SHA to pin.
 ARG CLIENT_JS_REF=main
